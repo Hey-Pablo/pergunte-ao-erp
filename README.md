@@ -1,10 +1,8 @@
 # Pergunte ao ERP
 
+> **Demonstração:** ![Demonstração da interface](docs/demo.gif)
+
 > **Status: concluído.** Servidor, validador de SQL, banco fictício, tela web e avaliação por gabarito prontos, com testes automatizados e CI. Falta rodar a avaliação com um provedor de IA real (chave própria; ver "Configurar sua chave").
-
-## Demonstração
-
-![Demonstração da interface](docs/demo.gif)
 
 ## Telas
 
