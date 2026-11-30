@@ -1,10 +1,14 @@
 # Pergunte ao ERP
 
-> **Demonstração:** ![Demonstração da interface](docs/demo.gif)
-
 > **Status: concluído.** Servidor, validador de SQL, banco fictício, tela web e avaliação por gabarito prontos, com testes automatizados e CI. Falta rodar a avaliação com um provedor de IA real (chave própria; ver "Configurar sua chave").
 
+## Demonstração
+
+![Demonstração da interface](docs/demo.gif)
+
 ## Telas
+
+> **Nota:** As respostas da IA nas telas abaixo são simuladas (modo mock, sem chave de API real).
 
 ### Tela Inicial
 
@@ -18,7 +22,7 @@ Após uma consulta bem-sucedida, a tela exibe:
 - **Explicação**: Interpretação natural da consulta
 - **SQL Executado**: Consulta gerada e formatada
 - **Tabela**: Resultados em formato de tabela
-- **Gráfico**: Visualização dos dados
+- **Gráfico**: Visualização dos dados (barras quando há coluna de texto + numérica)
 
 ![Resultado da Consulta](docs/desktop-results.png)
 
