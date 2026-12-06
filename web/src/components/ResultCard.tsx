@@ -83,7 +83,7 @@ export function DataTable({ data, columns, maxRows = 100 }: DataTableProps) {
                 if (value === null || value === undefined || value === '') {
                   formattedValue = '<span style="color: var(--color-text-muted); font-style: italic;">null</span>';
                 } else if (colType?.isNumeric && typeof value === 'number') {
-                  if (col.toLowerCase().includes('valor') || col.toLowerCase().includes('preco') || col.toLowerCase().includes('total') || col.toLowerCase().includes('faturamento')) {
+                  if (col.toLowerCase().includes('valor') || col.toLowerCase().includes('preco') || col.toLowerCase().includes('faturamento')) {
                     formattedValue = formatCurrency(value);
                   } else {
                     formattedValue = formatNumber(value);
